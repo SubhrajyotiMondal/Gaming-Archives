@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Arcive</title>
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- bootstrap LINK -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <!-- CDN LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/brands.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/regular.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/solid.min.css">
+
+</head>
+
+<body class="bg-black">
+
+    <head>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-black m-2">
+
+            <div class="container-fluid ">
+
+                <!-- LOGO -->
+                <div class="logo">
+                    <a class="navbar-brand" href="../index.html">
+                        <img src="../img/logo.png" width="50" height="50">
+                    </a>
+                </div>
+
+                <!-- HAMBURGER -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- MENU -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto d-flex justify-content-evenly w-100">
+
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="../index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="../html/Games.html">Games</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="../html/emulator_guides.html">
+                                Emulator Guides
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="../html/leaderboards.html">
+                                Leaderboards
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="../html/community.html">
+                                Community
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <!-- BUTTONS -->
+                <div class="d-flex gap-2">
+                    <a href="./html/sign_up.html" class="btn btn-outline-success">
+                        Sign Up
+                    </a>
+
+                    <a href="./html/login.html" class="btn btn-outline-warning">
+                        Login
+                    </a>
+                </div>
+            </div>
+
+        </nav>
+
+    </head>
+
+    <main>
+        <div class="container-fluid">
+            <div id="carouselExampleIndicators" class="carousel slide mx-0 mb-5 " data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="./img/banner1.jpg" class="d-block w-100" alt="banner1">
+                        <h2 class="text-center text-light position-absolute top-50 start-50 translate-middle bg-transparent">Lorem
+                            ipsum dolor sit amet consectetur adipisicing elit.</h2>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="./img/banner2.jpg" class="d-block w-100" alt="banner2">
+                        <h2 class="text-center text-light position-absolute top-50 start-50 translate-middle bg-transparent">Lorem
+                            ipsum dolor sit amet consectetur adipisicing elit.</h2>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="./img/banner2.jpg" class="d-block w-100" alt="banner2">
+                        <h2 class="text-center text-light position-absolute top-50 start-50 translate-middle bg-transparent">Lorem
+                            ipsum dolor sit amet consectetur adipisicing elit.</h2>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="./img/banner3.jpg" class="d-block w-100" alt="banner3">
+                        <h2 class="text-center text-light position-absolute top-50 start-50 translate-middle bg-transparent">Lorem
+                            ipsum dolor sit amet consectetur adipisicing elit.</h2>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- featured game -->
+        <div class="container my-5">
+
+            <h2 class="mb-4 text-center">Featured Games</h2>
+
+            <!-- Horizontal Scroll Section -->
+            <div class="d-flex flex-row flex-nowrap overflow-auto gap-5">
+
+                <!-- Card 1 -->
+                <div class="card bg-dark text-light" style="min-width: 18rem;">
+                    <img src="./img/Super_mario.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Super Mario</h5>
+                        <p class="card-text">Classic platform adventure.</p>
+                        <a href="#" class="btn btn-primary">View</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card bg-dark text-light" style="min-width: 18rem;">
+                    <img src="./img/pacman.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Pac-Man</h5>
+                        <p class="card-text">Arcade legend.</p>
+                        <a href="#" class="btn btn-primary">View</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card bg-dark text-light" style="min-width: 18rem;">
+                    <img src="./img/zalda.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Zelda</h5>
+                        <p class="card-text">Fantasy adventure.</p>
+                        <a href="#" class="btn btn-primary">View</a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card bg-dark text-light" style="min-width: 18rem;">
+                    <img src="./img/sonic.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Sonic</h5>
+                        <p class="card-text">Fast-paced fun.</p>
+                        <a href="#" class="btn btn-primary">View</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-light">
+
+        <div class="container ">
+            <div class="row mt-5 pt-5">
+
+                <!-- About -->
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-warning"><img src="./img/console.png" alt=""> Retro Gaming Archive</h5>
+                    <p>
+                        A nostalgic hub for classic games, emulator guides,
+                        fan art, and high-score legends. Relive the golden age of gaming.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-info">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="./index.html" class="text-light text-decoration-none">Home</a></li>
+                        <li><a href="./html/Games.html" class="text-light text-decoration-none">Games</a></li>
+                        <li><a href="./html/emulator guides.html" class="text-light text-decoration-none">Emulators</a>
+                        </li>
+                        <li><a href="./html/leaderboards.html" class="text-light text-decoration-none">Leaderboard</a>
+                        </li>
+                        <li><a href="./html/community.html" class="text-light text-decoration-none">Community</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-success">Community</h5>
+                    <p>Join fellow retro gamers!</p>
+                    <a href="#" class="btn btn-outline-warning btn-sm me-2"><img src="./img/discord.png" alt=""></a>
+                    <a href="#" class="btn btn-outline-info btn-sm me-2"><img src="./img/reddit.png" alt=""></a>
+                    <a href="#" class="btn btn-outline-danger btn-sm"><img src="./img/youtube.png" alt=""></a>
+                </div>
+
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="text-center border-top border-secondary pt-3 mt-3">
+                <p class="mb-0">
+                    © 2026 <a href="../index.html" class="text-decoration-none">PlayZest</a> Gaming Archive | Built with Bootstrap <img src="./img/console.png" alt="">
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="./js/main.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

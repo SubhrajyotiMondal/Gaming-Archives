@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboards</title>
+
+    <!-- bootstrap LINK -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <!-- CDN LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/brands.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/regular.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/solid.min.css">
+</head>
+
+<body class="bg-dark">
+
+    <head>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-black m-2">
+
+            <div class="container-fluid ">
+
+                <!-- LOGO -->
+                <div class="logo">
+                    <a class="navbar-brand" href="../index.html">
+                        <img src="../img/logo.png" width="50" height="50">
+                    </a>
+                </div>
+
+                <!-- HAMBURGER -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- MENU -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto d-flex justify-content-evenly w-100">
+
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="../index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="../html/Games.html">Games</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="../html/emulator_guides.html">
+                                Emulator Guides
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="../html/leaderboards.html">
+                                Leaderboards
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="../html/community.html">
+                                Community
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <!-- BUTTONS -->
+                <div class="d-flex gap-2">
+                    <a href="./html/sign_up.html" class="btn btn-outline-success">
+                        Sign Up
+                    </a>
+
+                    <a href="./html/login.html" class="btn btn-outline-warning">
+                        Login
+                    </a>
+                </div>
+            </div>
+
+        </nav>
+    </head>
+
+    <main>
+
+        <!-- Title -->
+        <div class="container text-center my-4 text-light">
+            <h1><img src="../img/trophy.png" alt=""> Top 10 Players</h1>
+        </div>
+
+        <!-- Form -->
+        <div class="container mb-4">
+            <div class="card bg-secondary p-3">
+
+                <div class="row g-2">
+                    <div class="col-md-4">
+                        <input id="player" class="form-control" placeholder="Player Name">
+                    </div>
+
+                    <div class="col-md-4">
+                        <input id="game" class="form-control" placeholder="Game">
+                    </div>
+
+                    <div class="col-md-4">
+                        <input id="score" type="number" class="form-control" placeholder="Score">
+                    </div>
+                </div>
+
+                <div class="text-center mt-3">
+                    <button onclick="addScore()" class="btn btn-warning">
+                        Submit Score
+                    </button>
+
+                    <button onclick="clearBoard()" class="btn btn-danger ms-2">
+                        Reset
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Table -->
+        <div class="container mb-5">
+            <table class="table table-dark table-striped text-center">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Player</th>
+                        <th>Game</th>
+                        <th>Score</th>
+                    </tr>
+                </thead>
+                <tbody id="board"></tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-light pt-5 pb-3 mt-5">
+
+        <div class="container">
+            
+            <!-- Bottom Bar -->
+            <div class="text-center border-top border-secondary pt-3 mt-3">
+                <p class="mb-0">
+                    © 2026 <a href="../index.html" class="text-decoration-none">PlayZest</a> Gaming Archive | Built with Bootstrap <img src="../img/console.png" alt="">
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="../js/leaderboards.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
